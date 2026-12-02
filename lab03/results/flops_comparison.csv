@@ -1,0 +1,4 @@
+model,layer,formula,hand_flops,thop_reported_macs,thop_approx_flops,profiling_error
+MLP,Linear 784 to 256,2 * 784 * 256,401408,200704.0,401408.0,
+CNN,First convolution,2 * 3 * 3 * 1 * 16 * 28 * 28,225792,112896.0,225792.0,
+Attention,Multi-head self-attention,2*16*64*192 + 2*16*16*64 + 2*16*16*64 + 2*16*64*64,589824,0.0,0.0,
