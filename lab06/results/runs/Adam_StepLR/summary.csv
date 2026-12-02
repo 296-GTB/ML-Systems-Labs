@@ -1,0 +1,2 @@
+run,batch_size,effective_batch,optimizer,scheduler,epochs,median_throughput,peak_memory_mb,validation_accuracy,test_accuracy,test_loss
+Adam_StepLR,128,128,Adam,StepLR,10,6020.779035159903,1267.109375,0.9036,0.8996,0.27791824264526366

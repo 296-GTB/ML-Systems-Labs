@@ -1,0 +1,2 @@
+run,batch_size,effective_batch,optimizer,scheduler,epochs,median_throughput,peak_memory_mb,validation_accuracy,test_accuracy,test_loss
+SGD_CosineAnnealingLR,128,128,SGD,CosineAnnealingLR,10,7711.99694714209,1257.85546875,0.9036,0.9035,0.2722083751678467

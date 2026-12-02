@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/porsh/ML-Systems-Labs/lab06/results/mlruns/523934991499646138/692662aba12b4fcca97114e3b3f206be/artifacts
+end_time: 1796228555615
+entry_point_name: ''
+experiment_id: '523934991499646138'
+lifecycle_stage: active
+run_id: 692662aba12b4fcca97114e3b3f206be
+run_name: SGD_CosineAnnealingLR
+run_uuid: 692662aba12b4fcca97114e3b3f206be
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796228475411
+status: 3
+tags: []
+user_id: porsh

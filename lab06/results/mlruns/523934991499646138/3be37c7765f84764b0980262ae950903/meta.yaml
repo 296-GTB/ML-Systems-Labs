@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/porsh/ML-Systems-Labs/lab06/results/mlruns/523934991499646138/3be37c7765f84764b0980262ae950903/artifacts
+end_time: 1796228378280
+entry_point_name: ''
+experiment_id: '523934991499646138'
+lifecycle_stage: active
+run_id: 3be37c7765f84764b0980262ae950903
+run_name: Adam_ReduceLROnPlateau
+run_uuid: 3be37c7765f84764b0980262ae950903
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796228288732
+status: 3
+tags: []
+user_id: porsh

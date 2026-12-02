@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/porsh/ML-Systems-Labs/lab06/results/mlruns/523934991499646138/833d6e6bd8a245a4a093b655f0585c57/artifacts
+end_time: 1796228102293
+entry_point_name: ''
+experiment_id: '523934991499646138'
+lifecycle_stage: active
+run_id: 833d6e6bd8a245a4a093b655f0585c57
+run_name: batch_512
+run_uuid: 833d6e6bd8a245a4a093b655f0585c57
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796228067948
+status: 3
+tags: []
+user_id: porsh

@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/porsh/ML-Systems-Labs/lab06/results/mlruns/523934991499646138/b845fce46359466a84849e4b0f7d438f/artifacts
+end_time: 1796228632131
+entry_point_name: ''
+experiment_id: '523934991499646138'
+lifecycle_stage: active
+run_id: b845fce46359466a84849e4b0f7d438f
+run_name: SGD_ReduceLROnPlateau
+run_uuid: b845fce46359466a84849e4b0f7d438f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796228555642
+status: 3
+tags: []
+user_id: porsh

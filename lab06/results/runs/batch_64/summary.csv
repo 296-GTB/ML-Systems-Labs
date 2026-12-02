@@ -1,0 +1,2 @@
+run,batch_size,effective_batch,optimizer,scheduler,epochs,median_throughput,peak_memory_mb,validation_accuracy,test_accuracy,test_loss
+batch_64,64,64,Adam,None,5,5755.051690195804,1255.23828125,0.8988,0.8976,0.2876068298339844

@@ -1,0 +1,2 @@
+interrupted_after_epoch,resumed_from_epoch,final_epoch,max_parameter_abs_error,max_training_loss_difference,uninterrupted_test_accuracy,resumed_test_accuracy
+3,4,5,0.0,0.0,0.8938,0.8938

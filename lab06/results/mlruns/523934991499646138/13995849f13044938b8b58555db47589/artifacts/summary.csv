@@ -1,0 +1,2 @@
+run,batch_size,effective_batch,optimizer,scheduler,epochs,median_throughput,peak_memory_mb,validation_accuracy,test_accuracy,test_loss
+SGD_StepLR,128,128,SGD,StepLR,10,5985.869050091291,1258.41015625,0.9012,0.9007,0.2797083686828613

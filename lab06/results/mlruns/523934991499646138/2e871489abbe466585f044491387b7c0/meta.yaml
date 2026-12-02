@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/porsh/ML-Systems-Labs/lab06/results/mlruns/523934991499646138/2e871489abbe466585f044491387b7c0/artifacts
+end_time: 1796228288707
+entry_point_name: ''
+experiment_id: '523934991499646138'
+lifecycle_stage: active
+run_id: 2e871489abbe466585f044491387b7c0
+run_name: Adam_CosineAnnealingLR
+run_uuid: 2e871489abbe466585f044491387b7c0
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796228196825
+status: 3
+tags: []
+user_id: porsh

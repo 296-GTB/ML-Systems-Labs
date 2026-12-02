@@ -1,0 +1,5 @@
+phase,cpu_time_ms,share_percent
+data_loading,524.966,7.929028634105399
+forward_pass,2454.238,37.068540394824744
+backward_pass,2942.191,44.43852875425684
+optimizer_step,699.416,10.563902216813018

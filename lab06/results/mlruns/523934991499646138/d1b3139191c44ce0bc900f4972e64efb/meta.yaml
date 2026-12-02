@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/porsh/ML-Systems-Labs/lab06/results/mlruns/523934991499646138/d1b3139191c44ce0bc900f4972e64efb/artifacts
+end_time: 1796228683861
+entry_point_name: ''
+experiment_id: '523934991499646138'
+lifecycle_stage: active
+run_id: d1b3139191c44ce0bc900f4972e64efb
+run_name: accumulation_64x4
+run_uuid: d1b3139191c44ce0bc900f4972e64efb
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796228632340
+status: 3
+tags: []
+user_id: porsh

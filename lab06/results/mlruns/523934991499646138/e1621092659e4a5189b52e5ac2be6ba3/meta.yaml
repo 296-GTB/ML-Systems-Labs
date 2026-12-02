@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/porsh/ML-Systems-Labs/lab06/results/mlruns/523934991499646138/e1621092659e4a5189b52e5ac2be6ba3/artifacts
+end_time: 1796228196795
+entry_point_name: ''
+experiment_id: '523934991499646138'
+lifecycle_stage: active
+run_id: e1621092659e4a5189b52e5ac2be6ba3
+run_name: Adam_StepLR
+run_uuid: e1621092659e4a5189b52e5ac2be6ba3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796228102491
+status: 3
+tags: []
+user_id: porsh
