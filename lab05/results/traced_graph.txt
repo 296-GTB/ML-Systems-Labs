@@ -1,0 +1,15 @@
+graph(%self : __torch__.TorchMLP,
+      %x : Double(32, 2, strides=[2, 1], requires_grad=0, device=cpu)):
+  %b2 : Tensor = prim::GetAttr[name="b2"](%self)
+  %w2 : Tensor = prim::GetAttr[name="w2"](%self)
+  %b1 : Tensor = prim::GetAttr[name="b1"](%self)
+  %w1 : Tensor = prim::GetAttr[name="w1"](%self)
+  %6 : Double(32, 8, strides=[8, 1], requires_grad=1, device=cpu) = aten::matmul(%x, %w1) # C:\Users\porsh\ML-Systems-Labs\lab05\src\run_lab05.py:217:0
+  %7 : int = prim::Constant[value=1]() # C:\Users\porsh\ML-Systems-Labs\lab05\src\run_lab05.py:217:0
+  %8 : Double(32, 8, strides=[8, 1], requires_grad=1, device=cpu) = aten::add(%6, %b1, %7) # C:\Users\porsh\ML-Systems-Labs\lab05\src\run_lab05.py:217:0
+  %hidden : Double(32, 8, strides=[8, 1], requires_grad=1, device=cpu) = aten::relu(%8) # C:\Users\porsh\ML-Systems-Labs\lab05\src\run_lab05.py:217:0
+  %10 : Double(32, strides=[1], requires_grad=1, device=cpu) = aten::matmul(%hidden, %w2) # C:\Users\porsh\ML-Systems-Labs\lab05\src\run_lab05.py:219:0
+  %11 : int = prim::Constant[value=1]() # C:\Users\porsh\ML-Systems-Labs\lab05\src\run_lab05.py:219:0
+  %12 : Double(32, strides=[1], requires_grad=1, device=cpu) = aten::add(%10, %b2, %11) # C:\Users\porsh\ML-Systems-Labs\lab05\src\run_lab05.py:219:0
+  %13 : Double(32, strides=[1], requires_grad=1, device=cpu) = aten::sigmoid(%12) # C:\Users\porsh\ML-Systems-Labs\lab05\src\run_lab05.py:218:0
+  return (%13)
