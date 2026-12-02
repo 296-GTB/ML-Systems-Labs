@@ -1,0 +1,47 @@
+check,column,violations,detail
+row_count,dataset,0,Expected 48842
+column_count,dataset,0,Expected 15
+missing_values,age,0,"Reported, not silently deleted"
+integer_type,age,0,int64
+missing_values,workclass,2799,"Reported, not silently deleted"
+category_dtype,workclass,0,category
+allowed_category,workclass,0,[]
+missing_values,fnlwgt,0,"Reported, not silently deleted"
+integer_type,fnlwgt,0,int64
+missing_values,education,0,"Reported, not silently deleted"
+category_dtype,education,0,category
+allowed_category,education,0,[]
+missing_values,education-num,0,"Reported, not silently deleted"
+integer_type,education-num,0,int64
+missing_values,marital-status,0,"Reported, not silently deleted"
+category_dtype,marital-status,0,category
+allowed_category,marital-status,0,[]
+missing_values,occupation,2809,"Reported, not silently deleted"
+category_dtype,occupation,0,category
+allowed_category,occupation,0,[]
+missing_values,relationship,0,"Reported, not silently deleted"
+category_dtype,relationship,0,category
+allowed_category,relationship,0,[]
+missing_values,race,0,"Reported, not silently deleted"
+category_dtype,race,0,category
+allowed_category,race,0,[]
+missing_values,sex,0,"Reported, not silently deleted"
+category_dtype,sex,0,category
+allowed_category,sex,0,[]
+missing_values,capital-gain,0,"Reported, not silently deleted"
+integer_type,capital-gain,0,int64
+missing_values,capital-loss,0,"Reported, not silently deleted"
+integer_type,capital-loss,0,int64
+missing_values,hours-per-week,0,"Reported, not silently deleted"
+integer_type,hours-per-week,0,int64
+missing_values,native-country,857,"Reported, not silently deleted"
+category_dtype,native-country,0,category
+allowed_category,native-country,0,[]
+missing_values,income,0,"Reported, not silently deleted"
+category_dtype,income,0,category
+allowed_category,income,0,[]
+range,age,0,Allowed 17 to 90
+range,hours-per-week,0,Allowed 1 to 99
+range,capital-gain,0,Allowed 0 to 99999
+range,capital-loss,0,Allowed 0 to 4356
+exact_duplicates,dataset,29,Only training duplicates will be removed

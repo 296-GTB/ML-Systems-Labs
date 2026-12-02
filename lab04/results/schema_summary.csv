@@ -1,0 +1,16 @@
+column,observed_dtype,missing_count
+age,int64,0
+workclass,category,2799
+fnlwgt,int64,0
+education,category,0
+education-num,int64,0
+marital-status,category,0
+occupation,category,2809
+relationship,category,0
+race,category,0
+sex,category,0
+capital-gain,int64,0
+capital-loss,int64,0
+hours-per-week,int64,0
+native-country,category,857
+income,category,0
