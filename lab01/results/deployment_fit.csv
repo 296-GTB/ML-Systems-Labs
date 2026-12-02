@@ -1,0 +1,9 @@
+model,platform,memory_limit_low_mb,memory_limit_high_mb,latency_limit_ms,size_limit_kb,memory_ok_at_max,latency_ok,size_ok,fits_budget
+LogisticRegression,Cloud,1024.0,1024.0,100,512000,True,True,True,Yes
+LogisticRegression,Edge,256.0,1024.0,50,51200,True,True,True,Only at higher memory capacity
+LogisticRegression,Mobile,64.0,256.0,20,10240,False,True,True,No
+LogisticRegression,TinyML,0.25,0.25,10,100,False,True,True,No
+RandomForest,Cloud,1024.0,1024.0,100,512000,True,True,True,Yes
+RandomForest,Edge,256.0,1024.0,50,51200,True,True,True,Only at higher memory capacity
+RandomForest,Mobile,64.0,256.0,20,10240,False,True,True,No
+RandomForest,TinyML,0.25,0.25,10,100,False,True,False,No
