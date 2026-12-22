@@ -1,0 +1,3 @@
+model,backend,test_accuracy,checkpoint_size_bytes,median_cpu_latency_ms_per_image
+Baseline FP32,not applicable,0.9067,3947582,0.14169296855470748
+Dynamic INT8 Linear,fbgemm,0.9071,1275282,0.14396562528418144

@@ -1,0 +1,19 @@
+﻿{
+  "source": "Lab 04 model comparison",
+  "dataset": "Adult income dataset",
+  "target": "income classification",
+  "baseline": {
+    "train_rows": 34174,
+    "test_rows": 14653,
+    "processed_features": 105,
+    "accuracy": 0.851498,
+    "f1": 0.656131
+  },
+  "with_features": {
+    "train_rows": 34174,
+    "test_rows": 14653,
+    "processed_features": 107,
+    "accuracy": 0.854637,
+    "f1": 0.664884
+  }
+}

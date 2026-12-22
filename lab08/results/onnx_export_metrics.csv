@@ -1,0 +1,2 @@
+model,onnx_version,onnxruntime_version,test_accuracy,max_absolute_output_error,tolerance_1e-4_pass,onnx_size_bytes,median_cpu_latency_ms_per_image
+Baseline CNN ONNX FP32,1.16.1,1.18.0,0.9067,2.86102294921875e-06,True,3946202,0.03653398425740306

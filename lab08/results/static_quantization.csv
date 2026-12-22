@@ -1,0 +1,2 @@
+model,backend,calibration_images,test_accuracy,checkpoint_size_bytes,median_cpu_latency_ms_per_image
+Static INT8 CNN,fbgemm,500,0.9061,1015390,0.08216093738155905
