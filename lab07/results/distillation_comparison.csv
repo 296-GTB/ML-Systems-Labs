@@ -1,0 +1,4 @@
+model,test_accuracy,parameters,checkpoint_size_bytes,median_cpu_latency_ms_per_image
+Teacher baseline,0.9067,985866,3947582,0.1537546877443674
+Student CE only,0.8932,98442,397864,0.06867499996587867
+Distilled student,0.8931,98442,397956,0.06750742159056244

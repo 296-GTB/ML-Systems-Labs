@@ -1,0 +1,2 @@
+model,test_accuracy,parameters,checkpoint_size_bytes,training_seconds,median_cpu_latency_ms_per_image
+OversizedCNN,0.9067,985866,3947582,175.69591080001555,0.1654035158935585

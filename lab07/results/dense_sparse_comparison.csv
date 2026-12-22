@@ -1,0 +1,4 @@
+execution,test_accuracy,checkpoint_size_bytes,median_cpu_latency_ms_per_image
+Baseline dense,0.9067,3947582,0.1526640626252629
+95% pruned dense execution,0.906,3947582,0.15733750024082838
+95% pruned sparse FC execution,0.906,1273421,0.18435117181070382
