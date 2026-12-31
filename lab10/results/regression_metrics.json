@@ -1,0 +1,6 @@
+{
+  "test_images": 1000,
+  "accuracy": 0.913,
+  "threshold": 0.8866999999999999,
+  "passed": true
+}

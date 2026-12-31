@@ -1,0 +1,20 @@
+[
+  {
+    "timestamp": "2026-12-31T19:48:58.774277+00:00",
+    "scenario": "Before simulated shift",
+    "reference_samples": 1000,
+    "recent_samples": 200,
+    "ks_statistic": 0.125,
+    "p_value": 0.010263978035117584,
+    "alert": false
+  },
+  {
+    "timestamp": "2026-12-31T19:48:59.725624+00:00",
+    "scenario": "After simulated shift",
+    "reference_samples": 1000,
+    "recent_samples": 200,
+    "ks_statistic": 0.7,
+    "p_value": 3.3030594532186273e-80,
+    "alert": true
+  }
+]
